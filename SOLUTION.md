@@ -92,6 +92,8 @@ DTOs use `class-validator` decorators, enforced globally via NestJS `ValidationP
 ### API Specification (OpenAPI/Swagger)
 The API is fully documented with OpenAPI 3.0 via `@nestjs/swagger`. Every controller, endpoint, DTO, and entity is annotated with Swagger decorators (`@ApiTags`, `@ApiOperation`, `@ApiResponse`, `@ApiParam`, `@ApiProperty`). Start the server and visit **[http://localhost:3000/api](http://localhost:3000/api)** for the interactive Swagger UI — the reviewer can explore and test all endpoints directly from the browser.
 
+**Postman / curl users:** Import the OpenAPI spec directly into Postman via `http://localhost:3000/api-json` (Import → Link) to get all 15 endpoints pre-configured with request schemas.
+
 ## How to Run the Application
 
 ```bash
